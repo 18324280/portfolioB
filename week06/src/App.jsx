@@ -19,12 +19,15 @@ const PRODUCTS = [
 
 function App() {
   // TODO Task 5: derive beautyProducts here using .filter()
-
+const beautyProducts = PRODUCTS.filter(product => product.category === 'beauty');
   return (
     <div className="app">
        <Header title="Product Directory" />
        <ProductStats products={PRODUCTS} />
       <ProductList products={PRODUCTS} />
+
+      <h2>Beauty Products</h2>
+      <ProductList products={beautyProducts} />
       {/*
         Warm-up: Header is already imported above.
         Once you complete Header.jsx, render it here:
