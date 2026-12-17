@@ -19,6 +19,7 @@ function App() {
 
   return (
     <div className="app">
+       <Header title="Product Directory" />
       {/*
         Warm-up: Header is already imported above.
         Once you complete Header.jsx, render it here:
