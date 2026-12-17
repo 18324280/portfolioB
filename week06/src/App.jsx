@@ -5,6 +5,7 @@ import ProductCard from './components/ProductCard.jsx'
 // TODO Task 3: import ProductList here
 import ProductList from './components/ProductList.jsx'
 // TODO Task 4: import ProductStats here
+import ProductStats from './components/ProductStats.jsx'
 
 // Sample data taken from product API https://dummyjson.com/products— used in Tasks 1–5
 const PRODUCTS = [
@@ -22,6 +23,7 @@ function App() {
   return (
     <div className="app">
        <Header title="Product Directory" />
+       <ProductStats products={PRODUCTS} />
       <ProductList products={PRODUCTS} />
       {/*
         Warm-up: Header is already imported above.
