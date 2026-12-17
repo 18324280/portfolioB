@@ -1,6 +1,7 @@
 import Header from './components/Header.jsx'
 import './App.css'; // Import the stylesheet
 // TODO Task 1: import ProductCard here
+import ProductCard from './components/ProductCard.jsx'
 // TODO Task 3: import ProductList here
 // TODO Task 4: import ProductStats here
 
@@ -20,6 +21,12 @@ function App() {
   return (
     <div className="app">
        <Header title="Product Directory" />
+        <ProductCard
+        title="CK One"
+        category="fragrances"
+        stock="5"
+        availabilityStatus="Low Stock"
+      />
       {/*
         Warm-up: Header is already imported above.
         Once you complete Header.jsx, render it here:
