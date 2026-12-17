@@ -1,11 +1,11 @@
 function ProductCard({ title, category, stock, availabilityStatus }) {
   return (
-    <div className={`product-card ${category ? 'beauty' : 'fragrance'}`}>
+    <div className={`product-card ${category}`}>
 
       {/* TODO Exercise 1: render title in an <h3> */}
-
+      <h3>{title}</h3>
       {/* TODO Exercise 1: render stock in a <span> with className="stock" */}
-
+      <span className="stock">Stock: {stock}</span>
       {/* TODO Exercise 2: beauty/fragrance category badge — use a ternary expression
             Beauty:   <span className="badge beauty">Beauty</span>
             Fragrances: <span className="badge fragrances">Fragrances</span>  */}
