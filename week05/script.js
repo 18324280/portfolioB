@@ -88,12 +88,14 @@ async function loadProducts() {
   //
   // TODO Task 5: call showLoading() before the try block.
   //              Add a finally block that calls hideLoading().
+  const products = await fetchProducts();
+  displayProducts(products);
 }
 
 
 // ── Initialisation ───────────────────────────────────────────────────────────
 
 // TODO Task 3: call loadProducts() here so it runs when the page loads.
-
+loadProducts();
 
 
